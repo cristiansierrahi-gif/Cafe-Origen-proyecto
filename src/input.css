@@ -1,1 +1,31 @@
+/* Importaciones de fuentes */
+@import url('https://fonts.googleapis.com/css2?family=Trocchi&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+/* Importación de Tailwind CSS */
 @import "tailwindcss";
+
+@theme {
+
+    /* Configuración de familia de fuentes */
+    --encabezado-fuente: 'Trocchi', serif;
+    --cuerpo-fuente: 'Plus Jakarta Sans', sans-serif;
+    --codigo-fuente: 'IBM Plex Mono', monospace;
+
+    @layer base
+    /* Estilos para los encabezados */
+    h1, h2, h3, h4, h5, h6 {
+        font-family: var(--encabezado-fuente);
+    }
+
+    /* Estilos para el cuerpo del texto */
+    body, p, li, a {
+        font-family: var(--cuerpo-fuente);
+    }
+
+    /* Estilos para el código y precios*/
+    span, button {
+        font-family: var(--codigo-fuente);
+    }
+}
