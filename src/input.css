@@ -8,6 +8,13 @@
 
 @theme {
 
+    /* Configuración de colores */
+    --color-fondo: #F9F6F0;
+    --texto-principal: #1C1917;
+    --primario: #2C1E18;
+    --secundario: #5A3E2B;
+    --acento: #D4A359;
+
     /* Configuración de familia de fuentes */
     --encabezado-fuente: 'Trocchi', serif;
     --cuerpo-fuente: 'Plus Jakarta Sans', sans-serif;
@@ -22,6 +29,8 @@
     /* Estilos para el cuerpo del texto */
     body, p, li, a {
         font-family: var(--cuerpo-fuente);
+        background-color: var(--color-fondo);
+        color: var(--texto-principal);
     }
 
     /* Estilos para el código y precios*/
