@@ -1,0 +1,75 @@
+# Cafe Origen - Proyecto Academico.
+
+## ¿Quienes son?
+
+Cafe Origen es una empresa Colombiana especializada en la venta de cafe a nivel nacional, donde busca conectar los caficultores con el consumidor final, ofreciendo trazabilidad, calidad y una experiencia de compra digital ágil.
+
+**Su publico objetivo:**
+
+- Jóvenes profesionales, amantes del café de especialidad, que valoran la historia detrás de cada grano y la comodidad de recibir café fresco en la puerta de su casa.
+
+- Oficinas que buscan calidad para sus espacios de trabajo o regalos corporativos. Tu plataforma debe proyectar **calidad, confianza y simplicidad.**
+
+**Analisis de competencia:**
+
+Esta empresa tiene como competencia empresas de cafe que llevan más recorrido como Juan Valdez, Colcafé, Cafe Quindio, etc.
+
+Lo que diferencia a esta marca es sus precios competitivos, su calidad de café garantizado, las distintas exportaciones, presentación de productos, plataforma web y sus elementos graficos que le dan la oportunidad de ser cercano con jovenes y adultos.
+
+
+
+## Identidad Visual y Sistema de Diseño:
+
+### A. Definición Gráfica y Marca
+
+#### **Colores**
+
+Cafe Orgien es una empresa que busca el estilo elegante, minimalista, moderno y autentico, por esto la plataforma cuenta con colores que resalta el café y sus preparaciones:
+
+| Uso principal                                                                                            | Color (HEX) | Nombre del color          |
+| -------------------------------------------------------------------------------------------------------- | ----------- | ------------------------- |
+| Fondo Base                                                                                               | #F9F6F0     | Papel crudo/blanco cálido |
+| Texto principal                                                                                          | #1C1917     | Grafito intenso           |
+| Color Primario (logo principal, acciones primarias y encabezados de marca.)                              | #2C1E18     | Expresso profundo         |
+| Color Secundario/Acentos (superficies secundarias, bordes suaves, etiquetas de origen y énfasis cálido.) | #D4A359     | Crema de origen           |
+
+**Nota:** Es importante revisar el manual de uso de la marca donde se puede apreciar de mejor manera colores y sus usos.
+
+#### **Tipografias**
+
+El cliente solicito una tipografía elegante, sans, que mantuviera un tono maduro, por eso teniendo en cuenta los trazos que se usan en el isotipo se escogio la tipografía Trocchi, la cual tiene las finalizaciones de las letras redondas que permiten trabajar de una mejor forma con el imagotipo.
+
+Para los textos se utiliza la tipografía Plus Jakarta Sans que permite tener una visualización mas comoda del contenido y secciones.
+
+Para precios y hacerlo más llamativo se opto por una tipografía que se juntara las dos cualidades por eso se uso como ultima tipografía IBM Plex Mono.
+
+| Tipografía               | Uso               |
+| ------------------------ | ----------------- |
+| Encabezados              | Trocchi           |
+| Cuerpo y UI              | Plus Jakarta Sans |
+| Mono/Datos (Precios/IDs) | IBM Plex Mono     |
+
+#### Nota importante:
+
+Los elementos SVG, Iconos e ilustraciones estaran en la carpeta del proyecto y en el manual, donde podra trabajar de forma correcta los elementos para seguir una linea grafica clara y organizada. Recomiendo leer el manual de identidad para consultar el uso de los elementos mencionados en el principio.
+
+#### Arquitectura:
+
+| Contenido                   | Ubicación                              |
+| --------------------------- | -------------------------------------- |
+| Paleta de colores           | Archivo CSS<br/> CSS -->styles.css     |
+| Tipografía y modificaciones | Archivo CSS<br/> CSS -->styles.css     |
+| Isotipo e imagotipo         | Carpeta logos<br/>Assets -->logos      |
+| Iconografía                 | Carpeta iconos<br/>Assets -->elementos |
+
+### **B. Sistema de Diseño (Tokens y Reglas UI)**
+
+#### Estructura CSS
+
+En el archivo se encontrara en la carpeta css: styles.css, donde se encontrara todas las configuraciones solicitadas por el cliente.
+
+##### **Configurar la paleta de colores** 
+
+
+
+
