@@ -21,20 +21,75 @@
     --codigo-fuente: 'IBM Plex Mono', monospace;
 
     @layer base
+
     /* Estilos para los encabezados */
     h1, h2, h3, h4, h5, h6 {
         font-family: var(--encabezado-fuente);
     }
 
     /* Estilos para el cuerpo del texto */
-    body, p, li, a {
+    body,
+    p,
+    li,
+    a {
         font-family: var(--cuerpo-fuente);
         background-color: var(--color-fondo);
         color: var(--texto-principal);
     }
 
     /* Estilos para el código y precios*/
-    span, button {
+    span {
         font-family: var(--codigo-fuente);
+    }
+
+    button {
+        font-family: var(--cuerpo-fuente);
+        border: 1px solid var(--secundario);
+        padding: 0.5rem 1rem;
+        border-radius: 0.25rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+}
+
+@layer components {
+
+    /* Estilos para los botones */
+    .boton-1{
+        background-color: var(--primario);
+        color: var(--color-fondo);
+    }
+
+    .boton-1:hover {
+        background-color: var(--secundario);
+    }
+
+    .boton-1:focus {
+        outline: 2px solid var(--acento);
+        outline-offset: 2px;
+    }
+
+    .boton-2{
+        background-color: var(--secundario);
+        color: var(--color-fondo);
+    }
+
+    .boton-2:hover {
+        background-color: #5A3E2B;
+    }
+
+    .boton-3{
+        color: var(--principal);
+        background: none;
+        font-style: underline;
+    }
+
+    .tarjeta-producto {
+        background-color: var(--color-fondo);
+        border: 1px solid var(--secundario);
+        border-radius: 0.5rem;
+        padding: 1rem;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+
     }
 }
