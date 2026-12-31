@@ -1,33 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="dist/output.css">
     <title>Inicio | Cafe Origen</title>
 </head>
+
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="productos.html">Productos</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+    <header class="fixed bg-fondo">
+        <nav class="flex justify-around">
+            <a href="index.html">
+                <img src="assets/logos/cafe origen/Artguru_BackgroundRemove_Logotipo.png" alt="Logo de Cafe Origen"
+                    class="logotipo">
+            </a>
+            <ul class="flex gap-5 justify-center items-center text-2xl">
+                <li class="hover:font-extrabold hover:text-acento"><a href="index.html">Inicio</a></li>
+                <li class="hover:font-extrabold hover:text-acento"><a href="#productos">Productos</a></li>
+                <li class="hover:font-extrabold hover:text-acento"><a href="crear.html">Crear cuenta</a></li>
+                <li class="hover:font-extrabold hover:text-acento"><a href="ingresar.html">Ingresar</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <section>
-            <h1>Bienvenido a Cafe Origen</h1>
-            <p>Descubre el sabor auténtico del café de origen.</p>
-        </section>
-        <section>
-            <h2>Nuestros Productos</h2>
-        </section>
+
+        <body>
+            <article id="mr-cafe">
+                <img src="assets/logos/mr cafe/mr cafe.svg" alt="IA Mr Cafe">
+            </article>
+            <section id="hero" class="flex flex-col">
+
+                <div id="imgaen" class="relative w-full h-[calc(100dvh-5rem)] overflow-hidden">
+                    <img src="assets/publicidad/Gemini_Generated_Image_b8b37c4ddb5ea8cf.jpg" alt="imagen inicio"
+                        class="w-full h-full object-cover object-center block">
+                </div>
+
+                <div id="bienvenida" class="flex flex-col m-10 items-center justify-center">
+                    <h1 class="text-5xl">Bienvenido a Cafe Origen</h1>
+                    <p class="text-2xl m-3">Un sitio para los que <em class="font-bold">aman lo original.</em></p>
+                </div>
+            </section>
+
+            <section id="productos" class="m-10">
+                <h2 class="text-4xl">Nuestros Productos</h2>
+
+                <article class="grid grid-cols-3 gap-6 m-10 items-stretch">
+
+                    <a href="reserva.html">
+                        <div id="producto-1" class="tarjeta-producto">
+                            <img src="assets/productos/Bolsa de Café Artesanal con Montañas.png"
+                                alt="Reserva de montaña" class="producto">
+                            <div class="contenido">
+                                <h3>Reserva de montaña</h3>
+                                <p>Chocolate amargo · Panela · Nuez</p>
+
+                                <div class="precio">
+                                    <span>$38.000</span>
+                                    <div class="botones">
+                                        <button class="boton-2">Saber más</button>
+                                        <button><img src="assets/elementos/Carrito.svg" alt="Icono de carrito"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="reserva.html">
+                        <div id="producto-2" class="tarjeta-producto">
+                            <img src="assets/productos/Café de Montaña_ Monolito de Jericó.png" alt="Bruma del Sur"
+                                class="producto">
+                            <div class="contenido">
+                                <h3>Bruma del Sur</h3>
+                                <p>Caramelo · Frutos rojos · Acidez cítrica</p>
+                                <div class="precio">
+                                    <span>$42.000</span>
+                                    <div class="botones">
+                                        <button class="boton-2">Saber más</button>
+                                        <button><img src="assets/elementos/Carrito.svg" alt="Icono de carrito"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="reserva.html">
+                        <div id="producto-3" class="tarjeta-producto">
+                            <img src="assets/productos/Café de Montaña_ Magdalena.png" alt="Sierra Nevada Orgánico"
+                                class="producto">
+                            <div class="contenido">
+                                <h3>Sierra Nevada Orgánico</h3>
+                                <p>Cacao · Almendra tostada · Cuerpo medio</p>
+                                <div class="precio">
+                                    <span>$45.000</span>
+                                    <div class="botones">
+                                        <button class="boton-2">Saber más</button>
+                                        <button><img src="assets/elementos/Carrito.svg" alt="Icono de carrito"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="reserva.html">
+                        <div id="producto-4" class="tarjeta-producto">
+                            <img src="assets/productos/Viento de Quindio.png" alt="Viento de Quindío" class="producto">
+                            <div class="contenido">
+                                <h3>Viento de Quindío</h3>
+                                <p>Miel · Durazno · Final floral suave</p>
+                                <div class="precio">
+                                    <span>$40.000</span>
+                                    <div class="botones">
+                                        <button class="boton-2">Saber más</button>
+                                        <button><img src="assets/elementos/Carrito.svg" alt="Icono de carrito"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="reserva.html">
+                        <div id="producto-5" class="tarjeta-producto">
+                            <img src="assets/productos/Volcán Galeras Especial.png" alt="Volcán Galeras Especial"
+                                class="producto">
+                            <div class="contenido">
+                                <h3>Volcán Galeras Especial</h3>
+                                <p>Cítricos dulces · Caña de azúcar · Manzana verde</p>
+                                <div class="precio">
+                                    <span>$48.000</span>
+                                    <div class="botones">
+                                        <button class="boton-2">Saber más</button>
+                                        <button><img src="assets/elementos/Carrito.svg" alt="Icono de carrito"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="reserva.html">
+                        <div id="producto-6" class="tarjeta-producto">
+                            <img src="assets/productos/Blend Oficina Origen.png" alt="Blend Oficina Origen"
+                                class="producto">
+                            <div class="contenido">
+                                <h3>Blend Oficina Origen</h3>
+                                <p>Avellana · Chocolate con leche · Bajo amargor</p>
+                                <div class="precio">
+                                    <span>$35.000</span>
+                                    <div class="botones">
+                                        <button class="boton-2">Saber más</button>
+                                        <button><img src="assets/elementos/Carrito.svg" alt="Icono de carrito"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+            </section>
+        </body>
     </main>
-    <footer>
+    <footer class="footer">
         <p>&copy; 2026 Cafe Origen. Todos los derechos reservados.</p>
         <p>Trabajo educativo</p>
     </footer>
 </body>
+
 </html>
